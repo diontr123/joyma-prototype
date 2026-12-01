@@ -6,8 +6,8 @@ No password or sign-in is needed. It's a clickable design prototype with sample 
 
 ## Two versions
 
-- **Main link, palette 1b refined:** Epilogue and Rethink Sans, headings in Kohl and call-to-action buttons in Warm joy. Application guidance on the rest of the colours is to follow. The spec sheet (tokens, colours with copyable hex values, components) is linked from the Screens page.
-- **Wireframe version, for UX review:** https://diontr123.github.io/joyma-prototype/wireframe/ (greyscale, with the event-type and state switches).
+- **Main link, palette 1b refined, a select few user flows only:** Epilogue and Rethink Sans, headings in Kohl and call-to-action buttons in Warm joy. Application guidance on the rest of the colours is to follow. The spec sheet (tokens, colours with copyable hex values, components) is linked from the Screens page.
+- **Wireframe version, the full event registration flow:** https://diontr123.github.io/joyma-prototype/wireframe/ (greyscale, with every event type and state). Use this one for UX review.
 
 ## Viewing tips
 

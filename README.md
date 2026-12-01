@@ -4,21 +4,13 @@
 
 No password or sign-in is needed. It's a clickable design prototype with sample data only. Nothing is saved or sent.
 
-## What's in it
+## Two versions
 
-- **Event flow:** the event page, then register, sign in, price, payment and confirmation. Use the switches in the top bar to change:
-  - the variant (1 or 2, on the event page)
-  - the event type: single, hybrid, multi-session or recurring
-  - the state: open, approval, member, lapsed, full or closed
-- **My Joyma:** the participant dashboard, with registrations, booking, cancellation, memberships, transactions and profile. Its hub has two layouts (1a cards, 1c list).
-- **Tokens:** spacing, radius, type, colour and components. Not for review yet.
+- **Main link, palette 1b refined:** Epilogue and Rethink Sans, headings in Kohl and call-to-action buttons in Warm joy. Application guidance on the rest of the colours is to follow. The spec sheet (tokens, colours with copyable hex values, components) is linked from the Screens page.
+- **Wireframe version, for UX review:** https://diontr123.github.io/joyma-prototype/wireframe/ (greyscale, with the event-type and state switches).
 
 ## Viewing tips
 
 - Use **View → Mobile** in the top bar to see any page in a scrollable phone frame.
 - The dark top bar belongs to the prototype only. It isn't part of the Joyma design.
-- Components are shadcn/ui (new-york style), matching the Joyma staging app. The orange on call-to-action buttons is for illustration only.
-
-## About this repo
-
-This repo holds only the built site, which GitHub Pages serves. The source lives in a separate private repo.
+- Components are shadcn/ui (new-york style), matching the Joyma staging app.
